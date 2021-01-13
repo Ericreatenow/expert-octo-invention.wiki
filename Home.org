@@ -1,0 +1,5 @@
+PACKAGE-REGISTRY.pkg.github.com$ docker images
+> < >
+> REPOSITORY        TAG        IMAGE ID       CREATED      SIZE
+> IMAGE_NAME        VERSION    IMAGE_ID       4     $ docker tag IMAGE_ID docker.pkg.github.com/OWNER/REPOSITORY/IMAGE_NAME:VERSION docker tag IMAGE_ID docker.pkg.github.com/OWNER$ docker build -t docker.pkg.github.com/OWNER/REPOSITORY/IMAGE_NAME:VERSION
+$ docker push docker.pkg.github.com/OWNER/REPOSITORY/IMAGE_NAME:VERSION
